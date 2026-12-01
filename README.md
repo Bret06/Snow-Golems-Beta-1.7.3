@@ -4,6 +4,8 @@
 
 This mod was made to add snow golems to Beta 1.7.3 exactly as they are in the latest versions of the game. If I missed any features or you notice any bugs feel free to make a issue report on [Github](https://github.com/Bret06/Snow-Golems-Beta-1.7.3) or submit a pull request with a fix. :D
 
+In my [**From The Fog: Legacy Edition**](https://www.youtube.com/playlist?list=PLNKBEUuBlvmI) series I built a lodge and I wanted to add a snow golem to it, so I made a mod for it. :)
+
 They can:
 - Attack hostiles.
 - Place snow as they walk.
