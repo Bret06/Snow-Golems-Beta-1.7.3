@@ -1,3 +1,5 @@
+<img src="https://github.com/Bret06/Snow-Golems-Beta-1.7.3/blob/main/src/main/resources/assets/snow_golem_beta/icon.png" width="150" height="150">
+
 # Snow Golems Beta
 
 This mod was made to add snow golems to Beta 1.7.3 exactly as they are in the latest versions of the game. If I missed any features or you notice any bugs feel free to make a issue report on [Github](https://github.com/Bret06/Snow-Golems-Beta-1.7.3) or submit a pull request with a fix. :D
