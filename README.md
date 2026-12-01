@@ -14,7 +14,7 @@ You might also be happy to hear no AI was used in the making of this mod. :)
 
 ## Usage
 
-This is a Ornite mod! Use their installer [HERE](https://ornithemc.net/download/) and then install the mod just like you would any other. :)
+This is a Ornithe mod! Use their installer [HERE](https://ornithemc.net/download/) and then install the mod just like you would any other. :)
 
 ## License
 
