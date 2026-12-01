@@ -12,6 +12,10 @@ They can:
 
 You might also be happy to hear no AI was used in the making of this mod. :)
 
+![GET HIM](https://github.com/Bret06/Snow-Golems-Beta-1.7.3/blob/main/branding/images/2026-12-01_16.58.53.png?raw=true)
+![HAPPY GUY](https://github.com/Bret06/Snow-Golems-Beta-1.7.3/blob/main/branding/images/2026-12-01_16.59.03.png?raw=true)
+![SHEARED GUY](https://github.com/Bret06/Snow-Golems-Beta-1.7.3/blob/main/branding/images/2026-12-01_16.59.14.png?raw=true)
+
 ## Usage
 
 This is a Ornithe mod! Use their installer [HERE](https://ornithemc.net/download/) and then install the mod just like you would any other. :)
