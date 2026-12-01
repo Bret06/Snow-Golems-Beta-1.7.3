@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "net.bret06.snow_golem_beta.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"PumpkinPlaced"
+	],
+	"client": [],
+	"server": [],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,19 @@
+# Snow Golems Beta
+
+This mod was made to add snow golems to Beta 1.7.3 exactly as they are in the latest versions of the game. If I missed any features or you notice any bugs feel free to make a issue report on [Github](https://github.com/Bret06/Snow-Golems-Beta-1.7.3) or submit a pull request with a fix. :D
+
+They can:
+- Attack hostiles.
+- Place snow as they walk.
+- Die in deserts.
+- Be sheared.
+
+You might also be happy to hear no AI was used in the making of this mod. :)
+
+## Usage
+
+This is a Ornite mod! Use their installer [HERE](https://ornithemc.net/download/) and then install the mod just like you would any other. :)
+
+## License
+
+This mod is licensed under the [Creative Common Zero v1.0 license](./LICENSE-TEMPLATE.md). So modify it however you want. :)

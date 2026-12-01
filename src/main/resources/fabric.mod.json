@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "snow_golem_beta",
+	"version": "${version}",
+	"name": "Snow Golems For Beta!",
+	"description": "A very simple mod that adds Snow Golems to Beta 1.7.3.",
+	"authors": [
+		"Bret06"
+	],
+	"contact": {
+		"homepage": "https://bret06.net/projects/snow-golem-beta",
+		"sources": "https://github.com/Bret06/Snow-Golems-Beta-1.7.3"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/snow_golem_beta/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"init": [
+			"net.bret06.snow_golem_beta.SnowGolemBeta"
+		],
+		"client-init": [
+			"net.bret06.snow_golem_beta.ClientInitializer"
+		]
+	},
+	"mixins": [
+		"snow_golem_beta.mixins.json"
+	],
+	"depends": {
+		"minecraft": "1.0.0-beta.7.3"
+	}
+}
