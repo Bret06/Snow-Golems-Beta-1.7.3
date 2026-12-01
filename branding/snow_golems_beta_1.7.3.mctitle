@@ -1,0 +1,42 @@
+{
+  "format": "minecraft-title",
+  "version": 9,
+  "lines": [
+    {
+      "text": "Snow Golems",
+      "font": "minecraft-ten-rounded",
+      "texture": "oak_planks",
+      "overlayMode": "custom",
+      "overlays": [
+        {
+          "blend": "source-over",
+          "overlay": "wave",
+          "sideWrap": true,
+          "edgeWrap": true,
+          "seed": 47,
+          "waveShape": "sine",
+          "level": 41,
+          "pixelation": 5,
+          "amplitude": 3,
+          "length": 36
+        }
+      ],
+      "edgeOverlayMode": "custom",
+      "edgeOverlays": [
+        {
+          "blend": "source-over",
+          "opacity": 50,
+          "overlay": "edge_outline_fade"
+        }
+      ],
+      "customBorder": true
+    },
+    {
+      "text": "Beta 1.7.3",
+      "font": "minecraft-five-bold",
+      "type": "small",
+      "depth": 16,
+      "texture": "edition"
+    }
+  ]
+}
